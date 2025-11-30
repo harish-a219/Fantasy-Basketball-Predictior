@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+jupyter
+ipykernel
+scipy
+
+#pip3 install -r requirements.txt
